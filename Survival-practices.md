@@ -1,108 +1,109 @@
-# Как согреться и охладиться
+# Staying Warm and Cooling Down
 
-[← Главная](Home) · [Температура и HUD](Temperature-and-HUD) · [Рецепты →](Recipes)
+[← Home](Home) · [Body temperature and the HUD](Temperature-and-HUD) · [Recipes →](Recipes)
 
-Температура воздуха — только начало. Выживание решают укрытие, сухость, одежда, еда и источники тепла или холода рядом.
+Air temperature is only the beginning. Survival depends on shelter, staying dry, clothing, food and nearby heat or cold sources.
 
-## Дом важнее всего
+## Shelter comes first
 
-Дом в Beyond Climate — это **замкнутое помещение**, защищённое стенами, крышей и закрытой дверью от внешней погоды. Внутри оно сохраняет тепло зимой и прохладу в жару. В непогоду это самое надёжное укрытие.
+In Beyond Climate a home is an **enclosed room**, protected from outside weather by walls, a roof and a closed door. Inside, it holds warmth in winter and coolness in summer. During bad weather it is the safest place to be.
 
-Что проверить:
+What to check:
 
-- **стены без лишних дыр**, особенно на уровне пола и головы;
-- **крыша есть над всей комнатой**, а не только уголок;
-- **дверь закрыта**. Открытая дверь сводит защиту на нет;
-- у входа не должно быть открытого проёма во внешний мир;
-- не оставляйте на ночь распахнутые ставни и окна без стёкол. Остеклённые окна допустимы, но полностью открытый проём — нет.
+- **walls with no unintended gaps**, particularly at floor and head height;
+- **a roof over the entire room**, not just one corner;
+- **the door is closed**. An open door throws away your protection;
+- no open hole to the outside beside the entrance;
+- glass windows are fine, but an open unscreened opening is not.
 
-Надёжный признак того, что игра видит укрытие, — **цельный значок домика** рядом с человечком HUD. Пунктирный домик означает, что проверка ещё не закончилась; арка — пещера; если значка укрытия нет, вы на улице.
+A reliable sign that the game recognises shelter is a **solid white house** beside the HUD figure. An amber dashed outline means the check has not finished yet; a white arch means a cave. If there is no shelter icon, you are outside.
 
-> **Навес — ещё не дом.** Крыша над головой защищает от дождя и помогает не промокнуть, но для сохранения тепла нужны стены и закрытый вход. Если замёрзли снаружи, постройте хотя бы маленькую герметичную хижину.
+> **A canopy is not a house.** A roof over your head keeps rain off and helps you stay dry, but keeping warmth needs walls and a closed entrance. If you are freezing outside, build at least a tiny sealed hut.
 
-Большой зал прогревать сложнее, чем компактную комнату. Начните с небольшой спальни или мастерской, поставьте в ней источник тепла и лишь потом расширяйте дом.
+A large hall is harder to warm than a compact room. Start with a small bedroom or workshop, put a heat source in it, and expand only later.
 
-## Тёплые блоки
+## Warming blocks
 
-Блоки-источники работают и в помещении, и на улице. Главное — чтобы они **горели или были включены**. Остывшая печь, потушенный костёр или выключенная лампа не греют.
+Heat sources work indoors and outdoors. The key condition is that they are **burning or switched on**. An unlit furnace, a dead campfire or a switched-off lamp does not warm you.
 
-| Что поставить | Примеры |
+| Group | Examples |
 |---|---|
-| Огонь и печи | Костёр, печь, плавильная печь, коптильня, обычный огонь |
-| Жар и лава | Лава, котёл с лавой, магма |
-| Свет и лампы | Факелы, фонари, медные факелы, медные фонари и лампы в разных состояниях, светильник Джека, светокамень, редстоуновая лампа, грибосвет, охристая квампа |
+| Fire and furnaces | Campfire, Furnace, Blast Furnace, Smoker, ordinary Fire |
+| Lava and heat | Lava, Lava Cauldron, Magma Block |
+| Light sources | Torch, Wall Torch, Lantern, Copper Torch, Copper Wall Torch, Jack o'Lantern, Glowstone, Redstone Lamp, Shroomlight, Ochre Froglight |
+| Copper lights | Copper Lantern and its exposed, weathered and oxidised variants (waxed or not), Copper Bulb and its variants |
 
-Это основные группы; полный список из 34 греющих блоков можно посмотреть на официальном сайте. Полезный сигнал HUD — **пламя справа** от шкалы: рядом есть источник тепла. Если оно пропало, огонь потух или вы отошли слишком далеко.
+Those are the main families; the website lists all **34 warming blocks**. A useful HUD signal is the **flame on the right** of the bar: a heat source is nearby. If it disappears, the fire went out or you moved too far away.
 
-Костёр и фонари неплохо поддерживают тепло в умеренном климате. В сильный мороз одного костра на улице может не хватить: несколько источников и закрытое помещение надёжнее. Печь быстрее и сильнее греет локацию, поэтому для зимовки она предпочтительнее одиночного факела.
+A campfire or a few lanterns can keep a mild night comfortable. In severe frost a single outdoor campfire may not be enough: several heat sources and an enclosed room are more reliable. A furnace warms more strongly and over a wider area than a single torch, so it is a better centrepiece for a winter base.
 
-## Холодные блоки
+## Cooling blocks
 
-Летом и в жарких биомах эти блоки охлаждают воздух вокруг. Они тоже должны быть активны: например, котёл с водой работает как холодный источник, а пустой — нет.
+In summer and hot biomes these blocks cool the air around them. They also need to be active or filled: a water cauldron works as a cold source, an empty one does not.
 
-| Что даёт прохладу | Примеры |
+| Cooling family | Examples |
 |---|---|
-| Лёд | Обычный лёд, талый лёд, плотный лёд, синий лёд |
-| Снег | Снежный покров, блок снега, рыхлый снег, котёл с рыхлым снегом |
-| Вода и холодный свет | Котёл с водой, морской фонарь, малахитовая и перламутровая квампы |
-| Огонь душ и холодные источники | Костёр душ, огонь душ, фонарь душ, факел душ, стержень Энда |
+| Ice | Ice, Frosted Ice, Packed Ice, Blue Ice |
+| Snow | Snow, Snow Block, Powder Snow, Powder Snow Cauldron |
+| Water and cold light | Water Cauldron, Sea Lantern, Verdant Froglight, Pearlescent Froglight |
+| Soul fire and other cold sources | Soul Campfire, Soul Fire, Soul Lantern, Soul Torch, Soul Wall Torch, End Rod |
 
-Всего таких блоков 18; полный перечень есть на сайте. **Снежинка слева** от шкалы HUD предупреждает, что поблизости есть охлаждающий блок.
+There are **18 cooling blocks** in total; the full list is on the website. A **snowflake on the left** of the HUD bar warns that a cooling block is nearby.
 
-Важно различать лёд:
+Not all ice behaves alike:
 
-- обычный и талый лёд тают при потеплении;
-- **плотный (packed ice) и синий лёд (blue ice)** не тают от температуры и подходят для долговременной системы охлаждения в пустыне или жарком доме.
+- ordinary Ice and Frosted Ice melt in warm conditions;
+- **Packed Ice and Blue Ice do not melt from temperature** and are suitable for a lasting cooling setup in a desert or hot house.
 
-Не ставьте охлаждающий блок вплотную к печи и не ждите, что лёд поможет согреться. Оценивайте общий результат по температуре воздуха и тела на HUD.
+Do not put a cooling block right next to a furnace and expect warmth. Judge the overall result by the air and body temperature on your HUD.
 
-## Вода, дождь и промокание
+## Water, rain and wetness
 
-Промокнуть можно в воде и под дождём. На HUD есть процент **«Промок»**, а также температура воды. Мокрый игрок охлаждается намного быстрее, и это главный источник смертельного переохлаждения.
+You get wet from water and rain. The HUD shows a **Wet** percentage and the water temperature. A wet player loses heat much faster, and this is the leading cause of fatal hypothermia.
 
-- **На холоде:** быстрее выбирайтесь из воды, уходите под крышу, не гуляйте под дождём и не стойте в мокрой одежде на морозе.
-- **В жаре:** вода помогает остыть; промокание здесь союзник, а не враг.
-- **Дождь:** надёжная крыша не даёт намокнуть. После купания в холодном озере не рассчитывайте на далёкий дом — грейтесь сразу, как только вышли на берег.
-- **Температура воды** на HUD помогает понять, безопасно ли нырять: ледяная вода опасна даже без порывов ветра.
+- **In cold:** get out of water quickly, get under a roof, stay out of rain and do not stand around in wet clothing on a freezing night.
+- **In heat:** water helps you cool down; being wet is an advantage here, not a danger.
+- **Rain:** a solid roof keeps you dry. After swimming in a cold lake, do not rely on a distant home — warm up immediately on the shore.
+- **Water temperature** on the HUD helps you judge whether it is safe to dive. Freezing water is dangerous even without a blizzard.
 
-## Одежда и утеплённая броня
+## Clothing and insulated armor
 
-Шерстяная броня — главный пассивный щит от климата. Для утепления возьмите **любую часть брони** и окружите её **восемью клетками шерсти одного цвета**. Рецепт показан на странице [«Рецепты»](Recipes).
+Wool-insulated armor is your main passive defence against climate. To insulate a piece, take **any armor piece** and surround it with **eight wool items of the same colour**. The recipe is on the [Recipes](Recipes) page.
 
-- Утеплить можно шлем, нагрудник, поножи и ботинки. **Элитры не утепляются.**
-- Уже обработанную часть повторно утеплить нельзя.
-- Каждая часть даёт примерно **+3 теплоизоляции**, полный комплект — до **+12**.
-- Броня замедляет **и нагрев, и охлаждение**. В холод она сохраняет ваше тепло, а в жару может мешать быстро остыть.
-- **Мокрая утеплённая броня почти не защищает от холода.** Сухой комплект в мороз полезен, мокрый — опасен.
+- You can insulate a helmet, chestplate, leggings or boots. **Elytra cannot be insulated.**
+- An already insulated piece cannot be insulated again.
+- Each insulated piece adds about **+3 insulation**, up to **+12** for a full set.
+- It slows **both warming and cooling**. In cold it keeps your heat in; in heat it can slow your ability to cool down.
+- **Wet insulated armor barely protects against cold.** A dry set is valuable in frost; a wet one is dangerous.
 
-Наглядно: если вы отправляетесь через заснеженное поле, наденьте сухую утеплённую броню и не прыгайте в прорубь. Если идёте в пустыню, она не гарантирует прохладу летом: берите лёд, воду и планируйте путь на тень и ночь.
+In practice: crossing a snowy plain calls for a dry insulated set and no diving into icy water. Crossing a desert in summer does not guarantee coolness just because you wear wool — bring ice and water, and plan your travel around shade and night.
 
-## Еда и питьё
+## Food and drink
 
-Еда с собственным температурным эффектом подталкивает тело в нужную сторону:
+Food with a temperature effect nudges your body in the right direction:
 
-- **горячая пища и напитки согревают** — хороши перед выходом на мороз и во время рейда;
-- **холодная еда и напитки охлаждают** — помогают в жаре; книга мода называет среди примеров молоко и воду из бутылки;
-- на HUD эффект показывают чашки: красная с паром греет, синяя со снежинкой охлаждает. Они мигают перед окончанием действия, так что вы успеете съесть добавку.
+- **Warm dishes and drinks warm you** — useful before heading into frost or during a cold journey;
+- **cold food and drinks cool you** — helpful in heat; the in-game guide names milk and water bottles as examples;
+- the HUD shows the effect with cups: red with steam for warming, blue with a snowflake for cooling. They blink before the effect ends, so you have time to eat or drink again.
 
-Ешьте осознанно: тёплая еда на морозе помогает, но не заменяет жильё. Холодный напиток на ледяном ветру не спасёт вас от переохлаждения, а горячий суп в пустыне под солнцем только ухудшит состояние.
+Eat deliberately. A warm meal helps in cold but does not replace a house. A cold drink on an icy wind will not save you from hypothermia, and hot soup under the desert sun will only make things worse.
 
-## Практические ситуации
+## Practical situations
 
-### Замерзаю вечером в умеренном биоме
+### I am freezing on an evening in a temperate biome
 
-Ночью даже весной бывает холодно, и в умеренном климате возможен снег. Закройте дверь, поставьте в комнате костёр или печь, переоденьтесь в сухое, съешьте что-нибудь горячее. Следите за человечком: голубой цвет и снежинки — сигнал действовать сейчас, тёмно-синий — уже идёт урон.
+Even spring nights can be cool, and snow is possible in temperate climates. Close the door, put a campfire or furnace in the room, change into something dry and eat something warm. Watch the figure: light blue and snowflakes mean act now; dark blue means damage has already started.
 
-### Застрял в снежном биоме
+### I am stuck in a snowy biome
 
-Не тратьте первый безопасный день на безцельное исследование. Срочно нужны маленький закрытый дом, топливо и огонь. Наружу выходите только в сухой утеплённой броне, короткими перебежками от тепла к теплу, с термометром в руке. Возвращайтесь к печи, как только тело перестало быть в норме.
+Spend the first safe day building a tiny closed shelter with fuel and fire. Go outside only in a dry insulated set, in short trips from one warm place to another, with the thermometer in your hand. Return to the furnace as soon as your body is no longer in the normal range.
 
-### Жара летом
+### Summer heat
 
-Планируйте работу на утро и вечер, отдыхайте в тени, используйте воду для охлаждения и держите в комнате плотный или синий лёд. Следите за цветом человечка: здесь опасность именно в перегреве. Мокрая одежда в жару помогает охлаждаться быстрее, поэтому вода — ваш друг.
+Plan work for morning and evening, rest in shade, use water to cool down and keep Packed Ice or Blue Ice in your room. Watch the figure: overheating is the danger here. Wet clothing helps you cool faster in heat, so water is your friend.
 
-### Зимовка и теплица
+### Wintering and a greenhouse
 
-Один из способов пережить холода — небольшой закрытый обогреваемый дом. Для грядок рядом с печью или в теплице тепло продлевает сезон; вне комфортного диапазона растения не растут. Ставьте печь так, чтобы она грела и рабочую зону, и теплицу, но оставляйте проход.
+A small enclosed and heated home can carry you through winter. For farms, heat from a furnace or greenhouse extends the growing season; crops outside their comfortable temperature range stop growing. Place the heat source so it warms both the work area and the greenhouse, while leaving a path through.
 
-> **Проверяйте результат, а не только рецепт.** Три сигнала HUD — температура воздуха, цвет человечка и его положение на шкале — показывают, действительно ли ваше укрытие и ваш костёр работают.
+> **Check the result, not just the recipe.** Air temperature, the figure's colour and its position on the bar tell you whether your shelter and your fire are actually working.

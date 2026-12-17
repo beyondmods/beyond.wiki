@@ -1,35 +1,35 @@
-# Настройки, команды и ответы на вопросы
+# Settings, Commands and FAQ
 
-[← Главная](Home) · [Рецепты](Recipes) · [Официальный сайт](https://beyondmods.github.io/beyond/)
+[← Home](Home) · [Recipes](Recipes) · [Official website](https://beyondmods.github.io/beyond/)
 
-## Настройки мода
+## Mod settings
 
-Параметры мода можно менять в меню настроек Beyond Climate. Удобнее всего открывать его через **Mod Menu**, если он у вас установлен. В одиночной игре вы сами распоряжаетесь конфигом, на сервере погодные и температурные правила задаёт администратор.
+Beyond Climate's options are available in its settings screen. **Mod Menu** is the convenient way to open them if you have it installed. In single-player you control the config yourself; on a server the administrator decides the climate and temperature rules.
 
-| Настройка | Что делает |
+| Setting | What it does |
 |---|---|
-| **Сложность** | Меняет силу и частоту давления климата. Доступны лёгкий, средний и высокий уровни. |
-| **Единицы температуры** | Цельсий или Фаренгейт. Влияет только на отображаемые градусы, не на расчёты и урон. |
-| **HUD: положение и масштаб** | Готовые углы, центр или свободное размещение; размер панели. Клавиша редактора по умолчанию — **K**. |
-| **Сообщения о состоянии** | Короткие реплики о стадиях тела в центре экрана. Их можно выключить. |
-| **Тени и солнце** | Значок солнца или облака и температурная поправка на свет и тень. В мультиплеере обычно выключают. |
-| **Совместимость с Euphoria** | Передаёт шейдеру сезон и длину месяца. Подробнее — в разделе [«Климат и календарь»](Climate-and-calendar). |
+| **Difficulty** | Changes how strongly and how often the climate pushes back. Easy, Normal and Hard are available. |
+| **Temperature units** | Celsius or Fahrenheit. Changes displayed degrees only, not simulation or damage. |
+| **HUD position and scale** | Preset corners, centre or free placement, plus panel size. The default editor key is **K**. |
+| **On-screen state messages** | Short status messages in the middle of the screen. They can be turned off. |
+| **Sun and shade in the world** | The sun/cloud icon and the temperature correction for sunlight and shade. Usually disabled in multiplayer. |
+| **Euphoria compatibility** | Passes the current season and month length to the shader. See [Climate, seasons and the calendar](Climate-and-calendar). |
 
-Параметры мира вроде длины месяца и стартового сезона выбираются при создании мира или настраиваются администратором. Меню конкретного мода может немного отличаться, если рядом установлены другие моды, но названия настроек выше соответствуют русской локализации Beyond Climate 0.1.0.
+World options such as month length and starting season are chosen when creating a world or set by an administrator. Menu wording can differ slightly if other mods are installed, but the names above follow the English Beyond Climate 0.1.0 localisation.
 
-## Сложность
+## Difficulty
 
-По умолчанию стоит **средняя** сложность. Переключать её можно в любой момент, даже в уже идущем мире:
+**Normal** is the default. You can switch difficulty at any time, even in an existing world:
 
-- **Лёгкая** — знакомство. Наказание за ошибки мягче, похолодание и жара переносятся легче, опасные погодные явления реже и слабее.
-- **Средняя** — основной способ игры. Нужно следить за одеждой, теплом, домом и погодой; ошибки ощутимы.
-- **Высокая** — суровое выживание. Тело быстрее теряет тепло, урон опаснее, метели и зной чаще и сильнее. Мокрая одежда и дальняя дорога без запаса еды и тепла смертельно опасны, дом особенно важен.
+- **Easy** — an introduction. Mistakes hurt less, cold and heat are easier to handle, and dangerous weather is weaker and less frequent.
+- **Normal** — the intended survival experience. You need to watch clothing, warmth, shelter and weather, and mistakes matter.
+- **Hard** — harsh survival. Your body responds faster to climate, damage is more dangerous, and blizzards and heatwaves are stronger and more frequent. Wet clothing and a long journey without food or warmth can be deadly; shelter is especially important.
 
-Уровень влияет на скорость изменения тела, урон, силу еды, частоту и интенсивность природных аномалий. Базовые правила мира, рецепты, HUD и понятие дома остаются теми же.
+Difficulty affects the rate at which your body responds, the damage it takes, how impactful food is, and the strength and frequency of weather anomalies. The core rules, recipes, HUD and shelter concept stay the same.
 
-### Как сменить сложность
+### How to change difficulty
 
-Если установлен **Mod Menu**: откройте `Mod Menu → Beyond Climate → Настройки температуры → Сложность`, выберите уровень и сохраните. В одиночной игре можно также использовать команду с правами оператора или включёнными читами:
+Changing difficulty requires operator rights on a server, or cheats enabled in single-player. With **Mod Menu**, open `Mod Menu → Beyond Climate → Temperature settings → Difficulty`, choose a level and save. You can also use these commands:
 
 ```mcfunction
 /realtemp difficulty easy
@@ -37,82 +37,82 @@
 /realtemp difficulty hard
 ```
 
-Проверить текущую сложность полезно командой:
+To check the current difficulty:
 
 ```mcfunction
 /realtemp status
 ```
 
-На сервере команду выполняет администратор или оператор. Клиенту не нужно менять сложность, чтобы она применилась: она хранится на сервере.
+On a server, an administrator or operator runs these commands. The setting is stored server-side, so clients do not each have to change it.
 
-## Команды календаря и сезона
+## Calendar and season commands
 
-Команды сезонов требуют прав оператора (в одиночной игре — включённые читы). Они полезны для серверов, съёмки и проверки механик без ожидания игровых дней.
+Season commands require operator permissions (in single-player, cheats must be enabled). They are useful for servers, recording and testing without waiting through in-game days.
 
-| Команда | Действие |
+| Command | Effect |
 |---|---|
-| `/season` | Показать текущий сезон, месяц и состояние календаря |
-| `/season set <месяц>` | Перейти к указанному месяцу. Названия месяцев в команде английские: `march`, `april`, `may`, `june`, `july`, `august`, `september`, `october`, `november`, `december`, `january`, `february` |
-| `/season advance <дней>` | Продвинуть календарь вперёд, например `/season advance 10` |
-| `/season days <3–30>` | Задать длину месяца от 3 до 30 дней; сезон всегда длится три месяца |
-| `/season freeze` | Приостановить ход календаря |
-| `/season unfreeze` | Снова запустить календарь |
-| `/season help` | Показать внутриигровую справку |
+| `/season` | Show the current season, month and calendar state |
+| `/season set <month>` | Jump to a month. The names are lowercase English: `march`, `april`, `may`, `june`, `july`, `august`, `september`, `october`, `november`, `december`, `january`, `february` |
+| `/season advance <days>` | Move the calendar forward, for example `/season advance 10` |
+| `/season days <3–30>` | Set month length from 3 to 30 days; a season always lasts three months |
+| `/season freeze` | Pause the calendar |
+| `/season unfreeze` | Resume the calendar |
+| `/season help` | Show the in-game command help |
 
-Например, `/season set april` сразу устанавливает апрель. Если календарь нужно заморозить для теста или ролевой игры, используйте `/season freeze`, а затем `/season unfreeze`.
+For example, `/season set april` moves the calendar to April. To freeze time for a test or roleplay, use `/season freeze`, then `/season unfreeze` when you are ready.
 
-Если рядом установлен другой мод с командой `/season`, используйте безопасную форму `/beyondclimate season …` — она относится именно к Beyond Climate.
+If another installed mod also registers `/season`, use `/beyondclimate season …` instead. That form always targets Beyond Climate.
 
-## Частые вопросы
+## Frequently asked questions
 
-### Мод не загружается или игра пишет о несовместимости
+### The mod will not load or the game reports incompatibility
 
-Проверьте: Minecraft **26.3**, Fabric Loader **0.19.5+**, Fabric API **0.166.2+**, Java **25**. Выпуск Beyond Climate 0.1.0 не поддерживает Minecraft 26.4. Убедитесь, что скачали публичный Beta-jar и положили его вместе с Fabric API в `mods` нужного профиля.
+Check that you have Minecraft **26.3**, Fabric Loader **0.19.5+**, Fabric API **0.166.2+** and Java **25**. Beyond Climate 0.1.0 does not support Minecraft 26.4. Make sure you downloaded the public Beta jar and put it together with Fabric API into the `mods` folder of the right profile.
 
-### На экране есть человечек, но нет цифр температуры
+### I see the little figure, but no temperature numbers
 
-Так и должно быть без термометра. Возьмите **термометр в руку** или наденьте **нагрудник с термометром**. Маленький человечек остаётся видимым всегда, а цифры воздуха, воды, тела и процент промокания — только с градусником. Если панель пропала или слишком мала, нажмите **K** и верните её на место.
+That is expected without a thermometer. Hold a **thermometer in your hand** or wear a **chestplate with a thermometer**. The small figure is always visible; the numeric air, water, body and wetness panel needs a thermometer. If the panel is missing or too small, press **K** to put it back and resize it.
 
-### Я в утеплённой броне, а всё равно замерзаю
+### I am wearing insulated armor and still freezing
 
-Проверьте четыре вещи: броня **сухая**; вы находитесь в **закрытом доме с закрытой дверью**, а не под одним навесом; рядом достаточно **горящих** источников тепла; вы не ждёте до последнего. Мокрая шерстяная броня почти не греет. Утепление замедляет охлаждение, но не даёт бесконечного тепла в сильный мороз. Первый день безопасен, но после ночи защита исчезает.
+Check four things: the armor is **dry**; you are inside a **closed home with the door shut**, not just under a canopy; there are enough **lit** heat sources nearby; and you reacted before reaching the danger zone. Wet wool barely insulates. Insulation slows heat loss but does not supply infinite warmth in severe frost. The first day is protected, but that protection ends with the first night.
 
-### Почему у костра на улице всё ещё холодно
+### Why is it still cold beside an outdoor campfire?
 
-У источника ограниченная дальность и сила. В мороз одного костра может не хватить. Разместите несколько источников или зайдите в небольшой закрытый дом с печью. Проверьте, горит ли костёр или включена ли лампа: неработающий блок не греет.
+A heat source has limited strength and range. One campfire may not be enough in severe frost. Place several sources or go inside a small closed house with a furnace. Check that the campfire is lit or the lamp is switched on: a block that is not active does not warm you.
 
-### Домик HUD пунктирный или отсутствует
+### The HUD house is dashed or missing
 
-Цельный домик означает защищённое помещение. Пунктир — проверка ещё не завершена. Если домика нет, проверьте крышу, все стены и закрытую дверь; просто стоять под навесом недостаточно. Арка означает пещеру, а без значка вы на улице. После ремонта подождите немного, пока игра заново проверит укрытие.
+A solid white house means a protected enclosed space. Amber dashes mean the scan has not finished yet. If there is no house icon, check the roof, all walls and the closed door; standing under a canopy is not enough. A white arch means a cave, and with no icon you are outside. After repairing your shelter, wait briefly while the game re-checks it.
 
-### Растения не растут
+### My crops are not growing
 
-Посмотрите на подсказку семян: мод сообщает, при какой температуре они растут. В слишком холодный или жаркий сезон растение может остановиться. Выберите подходящий сезон, перенесите посадки в тёплое закрытое помещение с печью или охлаждайте теплицу в жару.
+Check the seed's tooltip: the mod tells you at which temperature it grows. In a season that is too cold or too hot, growth can stop. Choose a suitable season, move the crop into a warm enclosed space with a furnace, or cool the greenhouse in extreme heat.
 
-### Как охладить дом жарким летом
+### How can I cool my house in a hot summer?
 
-Закройте двери и ставьте внутри охлаждающие блоки. Лёд и снег помогают, пока не растаяли; **плотный и синий лёд** не тают от температуры и служат дольше. Обычный и талый лёд при тепле растают. Дополнительно помогают вода и тень — в воде можно купаться, а в тени в жарком климате прохладнее.
+Close the doors and place cooling blocks inside. Ice and snow help while they last, but **Packed Ice and Blue Ice do not melt from temperature** and last as cooling sources. Ordinary Ice and Frosted Ice melt when it gets warm. Water and shade also help: you can cool off by swimming, and shade is cooler in hot climates.
 
-### Почему на морозе броня быстрее остывает после купания
+### Why do I get colder faster after swimming on a freezing night?
 
-Вода и дождь повышают промокание. Мокрый игрок охлаждается намного быстрее, а мокрая броня почти не удерживает тепло. В холодную погоду избегайте воды и дождя, держитесь под крышей и грейтесь у огня. В жару та же влага помогает охлаждаться.
+Water and rain raise your wetness. A wet player loses heat much faster and wet wool barely holds warmth. In cold weather stay out of water and rain, stay under a roof and warm up near fire. In heat the same moisture helps you cool down.
 
-### Идёт снег или дождь, это нормально
+### It is snowing or raining — is that normal?
 
-Да. Осадки зависят от температуры: в мороз выпадает снег, в тепло — дождь. В высокогорье и зимой осадки чаще становятся снежными. Снег и лёд тают при потеплении. Сезонные аномалии вроде метели и зноя — часть выживания; их сила зависит от сложности.
+Yes. Precipitation depends on temperature: below freezing it falls as snow, in warmth as rain. At high altitude and in winter it is more likely to snow. Snow and ice melt as conditions warm. Seasonal anomalies such as blizzards and heatwaves are part of survival, and their strength depends on difficulty.
 
-### Нужны ли шейдеры
+### Do I need shaders?
 
-Нет. Все механики температуры, сезоны, календарь, рост растений и погода работают без шейдерпаков. Шейдеры нужны только для более красивого сезонного визуала. Для синхронизации с Euphoria Patches задайте длину сезона равной числу дней в месяце × 3.
+No. Temperature mechanics, seasons, calendar, crop growth and weather all work without a shader pack. Shaders only improve the seasonal visuals. For Euphoria Patches sync, set the shader's season length to the number of days in a month × 3.
 
-### Можно ли играть по сети
+### Can I play on a server?
 
-Да, Beyond Climate работает на клиенте и сервере. Установите одну и ту же версию мода и на сервер, и на подключающиеся клиенты. Сложность, календарь и серверные параметры задаются на стороне сервера; клиентские настройки HUD и единиц измерения остаются личными.
+Yes, Beyond Climate works on client and server. Install the same mod version on the server and on every connecting client. Difficulty, calendar and server rules are controlled server-side; local HUD and temperature units remain personal preferences.
 
-### Будет ли поддержка 26.4
+### Will Minecraft 26.4 be supported?
 
-В выпуске 0.1.0 её нет: поддерживается только Minecraft 26.3. Не используйте этот jar в 26.4 и следите за новостями официальных каналов.
+Not in release 0.1.0: this build supports Minecraft 26.3 only. Do not use this jar on 26.4, and follow the official channels for news.
 
-## Нашли проблему или хотите помочь
+## Found a problem or want to help?
 
-Публикация выпуска проходит через CurseForge. Отзывы и сообщения об ошибках лучше оставлять на странице проекта: укажите версию Minecraft, загрузчик, версию Beyond Climate, список других модов и что именно произошло. При проблемах с температурой приложите скриншот HUD и место, где вы находитесь.
+The public release is distributed through CurseForge. Leave feedback and bug reports on the project page. Include your Minecraft version, loader, Beyond Climate version, a list of other mods and exactly what happened. For temperature problems, attach a screenshot of the HUD and tell us where your character is standing.

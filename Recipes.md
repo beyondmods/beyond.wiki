@@ -1,92 +1,92 @@
-# Рецепты
+# Recipes
 
-[← Главная](Home) · [Как согреться и охладиться](Survival-practices) · [Настройки и FAQ →](Settings-commands-FAQ)
+[← Home](Home) · [Staying warm and cooling down](Survival-practices) · [Settings and FAQ →](Settings-commands-FAQ)
 
-Все рецепты ниже — обычный верстак. Сетка показана так, как выкладывать предметы в 3×3. Прочерк означает пустую клетку. Названия ингредиентов соответствуют русской локализации игры.
+All recipes use a normal crafting table. Each grid shows how to arrange items in its 3×3 cells. A dash is an empty cell. Ingredient names follow the English Minecraft and Beyond Climate naming.
 
-## Термометр
-
-```text
-Доски  | Стекло     | Доски
-Доски  | Стекло     | Доски
-Доски  | Редстоун   | Доски
-```
-
-**Нужно:** 6 любых досок, 2 стекла, 1 редстоун. На выходе — один термометр.
-
-Это первый крафт, который стоит сделать каждому. Возьмите термометр в руку, чтобы включить полные цифры и шкалу HUD. Термометр также можно поставить в рамку как настенный индикатор.
-
-## Нагрудник с термометром
+## Thermometer
 
 ```text
-Самородок  | Ваш нагрудник | Самородок
-Прочерк    | Самородок     | Прочерк
-Прочерк    | Термометр     | Прочерк
+Planks | Glass    | Planks
+Planks | Glass    | Planks
+Planks | Redstone | Planks
 ```
 
-**Нужно:** любой нагрудник, 3 железных самородка, 1 обычный термометр. В центре верхнего ряда кладётся именно нагрудник, который вы хотите улучшить.
+**Ingredients:** 6 planks of any wood, 2 glass, 1 redstone dust. Result: one Thermometer.
 
-> **Не путайте:** используются железные **самородки**, а не слитки. Это 3 самородка и термометр; в награду получится нагрудник со встроенным градусником. Он показывает ту же полную информацию HUD, но руки остаются свободны.
+This is the first craft every player should make. Hold the thermometer in your hand to reveal the full numeric HUD and bar. It can also be placed in an item frame as a wall indicator.
 
-Если вы уже сделали термометр, второй крафтить не нужно: он входит в этот рецепт.
-
-## Утеплённая броня
+## Chestplate with a thermometer
 
 ```text
-Шерсть одного цвета | Шерсть того же цвета | Шерсть того же цвета
-Шерсть того же цвета | Ваша броня            | Шерсть того же цвета
-Шерсть того же цвета | Шерсть того же цвета | Шерсть того же цвета
+Iron nugget | Your chestplate | Iron nugget
+Empty       | Iron nugget     | Empty
+Empty       | Thermometer     | Empty
 ```
 
-**Нужно:** любая часть брони в центре и **8 шерсти одного цвета** вокруг неё. На выходе — та же часть брони, но с шерстяной подкладкой.
+**Ingredients:** any chestplate, 3 iron nuggets and 1 plain Thermometer. Put the chestplate you want to improve in the top-centre cell.
 
-Подойдёт шлем, нагрудник, поножи или ботинки. **Элитры не подходят.** Уже утеплённую вещь повторно не утеплить. Для полного комплекта повторите рецепт для четырёх частей.
+> **Do not mix these up:** the recipe uses iron **nuggets**, not ingots. With 3 nuggets and a thermometer you receive your chestplate with an integrated thermometer. It shows the same full HUD readings while leaving your hand free.
 
-- Каждая утеплённая часть добавляет **+3 теплоизоляции**.
-- Четыре части дают до **+12**: дольше сохраняют тепло в холод, но и замедляют нагрев в жару.
-- Мокрая утеплённая броня почти не защищает от холода, поэтому держите комплект сухим.
+If you already own a thermometer, do not craft another one: it is consumed in this recipe.
 
-Цвет шерсти может быть любым, но все восемь клеток должны быть заполнены шерстью одного цвета. Стрижка овец и окрашивание шерсти в Minecraft помогают собрать нужный комплект.
-
-## Картина-календарь
+## Insulated armor
 
 ```text
-Кожа    | Прочерк       | Кожа
-Прочерк | Железный самородок | Прочерк
-Бумага  | Бумага        | Бумага
+Same-colour wool | Same-colour wool | Same-colour wool
+Same-colour wool | Your armor       | Same-colour wool
+Same-colour wool | Same-colour wool | Same-colour wool
 ```
 
-**Нужно:** 3 кожи, 1 железный самородок, 3 бумаги. Получится предмет «Календарь», который вешается на стену как картина.
+**Ingredients:** one armor piece in the centre and **8 wool of the same colour** around it. Result: the same armor piece with wool insulation.
 
-Возьмите календарь в руку, наведитесь на стену и нажмите правой кнопкой. Если повесить нужно на печь или сундук, зажмите **Shift**. Календарь показывает текущий месяц, число и год по мировому времени.
+This works for a helmet, chestplate, leggings or boots. **Elytra do not qualify.** An already insulated piece cannot be treated again. Repeat the recipe for all four parts to complete a set.
 
-## Термодатчик для редстоуна
+- Each insulated piece adds **+3 insulation**.
+- Four pieces give up to **+12**: they keep warmth in longer during cold, but also slow warming in heat.
+- Wet insulated armor barely protects against cold, so keep the set dry.
 
-Это необязательный крафт для технических игроков: он превращает температуру места в редстоуновый сигнал.
+The wool colour can be any colour, but all eight cells must match. Shearing sheep and dyeing wool helps you assemble a matching set.
+
+## Calendar
 
 ```text
-Стекло | Кварц         | Стекло
-Золото | Алмаз         | Золото
-Стекло | Блок редстоуна | Стекло
+Leather       | Empty              | Leather
+Empty         | Iron nugget        | Empty
+Paper         | Paper              | Paper
 ```
 
-**Нужно:** 4 стекла, 1 кварц, 2 золотых слитка, 1 алмаз, 1 блок редстоуна. Получится термодатчик — блок-плита, который выдаёт сигнал силой **от 0 до 15** в зависимости от температуры места.
+**Ingredients:** 3 leather, 1 iron nugget and 3 paper. Result: a Calendar item that hangs on a wall like a painting.
 
-Нажмите по нему правой кнопкой, чтобы переключить режим:
+Hold the calendar, look at a wall and right-click. To place it on a furnace or chest, hold **Shift** while right-clicking. The calendar shows the current month, day and year according to world time.
 
-| Режим | Диапазон | Шаг |
+## Thermo Sensor for redstone
+
+This is an optional craft for technical players: it turns the temperature of a location into a redstone signal.
+
+```text
+Glass       | Quartz           | Glass
+Gold Ingot  | Diamond          | Gold Ingot
+Glass       | Block of Redstone | Glass
+```
+
+**Ingredients:** 4 glass, 1 nether quartz, 2 gold ingots, 1 diamond and 1 Block of Redstone. Result: a Thermo Sensor — a block-shaped sensor that outputs an analogue signal from **0 to 15** based on temperature.
+
+Right-click it to toggle the mode:
+
+| Mode | Range | Step |
 |---|---|---|
-| Дом | +20…+35 °C | сигнал меняется на 1 °C |
-| Улица | −30…+45 °C | сигнал меняется на 5 °C |
+| Home | +20…+35 °C | signal changes every 1 °C |
+| Street (outdoor) | −30…+45 °C | signal changes every 5 °C |
 
-Сигнал можно подать прямо на редстоун. Например, датчик в теплице может открывать люк над костром, когда температура падает, а в доме — включать дополнительное охлаждение летом. В игре датчик периодически обновляет показание, поэтому механизмам из люков и поршней не нужно дёргаться каждый тик.
+Its output can power redstone directly. For example, a greenhouse sensor could open a hatch over a furnace when it gets cold, or a house sensor could trigger extra cooling in summer. The sensor refreshes its reading periodically, so a piston or trapdoor mechanism does not need to chatter every tick.
 
-## Что выбрать первым
+## What to craft first
 
-1. **Термометр** — без него вы видите только цвет человечка, но не точные показатели воздуха, тела и воды.
-2. **Нагрудник с термометром** — руки свободны, информация остаётся.
-3. **Утеплённые ботинки или нагрудник** — первые шаги к комфортной зимовке.
-4. **Календарь** — планирование сезона и подготовка к зиме.
-5. **Термодатчик** — когда захочется автоматики.
+1. **Thermometer** — without it you see only the coloured figure, not exact air, body and water readings.
+2. **Chestplate with a thermometer** — keep both hands free while staying informed.
+3. **Insulated boots or chestplate** — the first steps towards a comfortable winter.
+4. **Calendar** — plan the season and prepare for winter in advance.
+5. **Thermo Sensor** — when you want redstone automation.
 
-> Точные ингредиенты и внешний вид рецептов также видны в книге, которую игрок получает в начале игры.
+> The in-game guide book you receive at the start also shows the ingredients and layouts.

@@ -1,69 +1,69 @@
-# Температура тела и HUD
+# Body Temperature and the HUD
 
-[← Установка и первый день](Installation-and-first-day) · [Главная](Home) · [Как согреться и охладиться →](Survival-practices)
+[← Installation and first day](Installation-and-first-day) · [Home](Home) · [Staying warm and cool →](Survival-practices)
 
-## Как работает тело
+## How body temperature works
 
-У температуры тела есть собственная инерция. Она не равна мгновенно температуре воздуха: тело постепенно стремится к тому, что чувствует кожа, и отстаёт от изменений. Поэтому не ждите, пока станет плохо, — уходите от опасного места заранее.
+Your body temperature has inertia. It does not instantly equal the air temperature: it gradually moves toward what your skin feels, lagging behind sudden changes. Do not wait until it becomes critical — leave a dangerous place early.
 
-- **Норма:** около **+36,6 °C**.
-- **Холодная опасность:** при температуре тела **+34,0 °C и ниже** начинается урон от переохлаждения.
-- **Жаркая опасность:** при **+39,2 °C и выше** начинается урон от перегрева.
-- Урон идёт не мгновенно при первом же пересечении границы: есть несколько секунд, чтобы отреагировать. Но ждать у границы нельзя.
-- В **первый игровой день до ночи** урон от температуры отключён.
+- **Normal:** about **+36.6 °C**.
+- **Cold danger:** at **+34.0 °C or below**, you take damage from hypothermia.
+- **Heat danger:** at **+39.2 °C or above**, you take damage from overheating.
+- Damage is delayed after crossing the threshold. You have a short window to react, but lingering near a dangerous temperature is not safe.
+- On the **first in-game day until night**, temperature damage is disabled.
 
-На температуру тела влияют температура воздуха и воды, ветер и погода, близость горячих и холодных блоков, укрытие, одежда, еда, промокание, а также солнце или тень. Часть этих факторов сильнее проявляется в экстремальных условиях — например, мокрая одежда на морозе ускоряет потерю тепла.
+Body temperature is affected by air and water temperature, weather, nearby hot or cold blocks, shelter, clothing, food, wetness and sunlight or shade. Some factors matter much more in extreme conditions — for example, wet clothing accelerates heat loss in freezing weather.
 
-## Маленький человечек всегда на экране
+## The little figure is always visible
 
-В нижней части экрана по умолчанию виден небольшой человечек-индикатор. Это быстрый способ понять состояние тела без точных чисел.
+By default, a small human figure appears near the bottom of the screen. It is your quick check of body state without looking at exact numbers.
 
-| Цвет или деталь | Что означает |
+| Colour or detail | Meaning |
 |---|---|
-| Обычный телесный цвет | Температура в норме |
-| Голубой | Организм охлаждается |
-| Тёмно-синий | Переохлаждение, идёт урон от холода |
-| Красный | Организм перегревается |
-| Багровый | Перегрев, идёт урон от жара |
-| Дрожь | Температура тела вышла из нормы |
-| Снежинки | Холодная сторона |
-| Искры | Жаркая сторона |
+| Flesh / skin tone | Temperature is normal |
+| Light blue | Your body is getting cold |
+| Dark blue | Cold damage: hypothermia |
+| Red | Your body is getting hot |
+| Crimson | Heat damage: overheating |
+| Shivering | Warning that something is wrong |
+| Snowflakes | Cold indicators |
+| Sparks | Heat indicators |
 
-Рядом могут появляться и другие значки:
+Other icons may appear beside it:
 
-- **Домик** — игра считает место защищённым помещением. **Пунктирный домик** — проверка ещё не завершена. **Арка** — пещера. Если значка укрытия нет, вы на открытом воздухе.
-- **Красная чашка** — еда или питьё согревают. **Синяя чашка** — охлаждают. Чашка мигает перед окончанием действия эффекта.
-- **Пламя** — рядом источник тепла. **Снежинка** — рядом источник холода.
-- **Солнце или облако** над человечком показывают влияние света и тени, если эта опция включена.
+- **White house** — the game recognises an enclosed shelter. **Amber dashed outline** — the shelter check has not finished yet. **White arch** — a cave. **No icon** — you are outside.
+- **Red cup with steam** — food or drink that warms you. **Blue cup with a snowflake** — something that cools you. The cup blinks before the effect ends.
+- **Flame on the right** — a hot block is nearby. **Snowflake on the left** — a cold block is nearby.
+- **Sun or cloud** above the figure shows whether you are in sunlight or shade, when the sun-and-shade option is enabled.
 
-## Числовая панель и термометр
+## Numeric HUD and the thermometer
 
-Маленький человечек виден всегда, но цифры и цветная шкала появляются только тогда, когда у вас есть **термометр**: держите его в руке или носите **нагрудник с термометром**. Встроенный градусник освобождает руку, не мешает держать меч или инструмент и показывает те же сведения.
+The little figure is always visible, but the numbers and the coloured bar appear only when the **thermometer** is active: hold it in your hand or wear a **chestplate with a thermometer**. An integrated thermometer frees your hand, so you can keep holding a sword or tool while seeing the same full information.
 
-На полной панели:
+The full panel shows:
 
-| Показатель | Смысл |
+| Reading | Meaning |
 |---|---|
-| **Воздух** | Температура окружающей среды вокруг вас |
-| **Вода** | Температура воды; особенно важно при купании и подводных путешествиях |
-| **Тело** | Ваша текущая температура тела |
-| **Промок** | Насколько вы мокры, в процентах |
+| **Air** | Temperature of the surrounding air |
+| **Water** | Water temperature; important when swimming or travelling underwater |
+| **Body** | Your current body temperature |
+| **Wet** | How wet you are, as a percentage |
 
-Под цифрами проходит цветная шкала тела. На ней видно ваше положение относительно комфортного диапазона и опасных зон; в холодной части появляются снежинки, в горячей — искры.
+Below the numbers is a bar running from cold blue to hot red. It shows your position relative to the comfort zone and dangerous heat and cold, with snowflakes or sparks marking the cold and hot sides.
 
-### Термометр можно поставить в рамку
+### The thermometer works in an item frame too
 
-Закреплённый в рамке термометр работает как настенный индикатор и тоже показывает точные значения. Это удобно для мастерской, базы или теплицы: взглянули на стену — поняли, когда подкинуть топливо или открыть вентиляцию.
+A thermometer placed in an item frame acts as a wall indicator and shows exact readings. It is handy in a workshop, base or greenhouse: glance at the wall to decide when to add fuel or ventilation.
 
-## Как двигать HUD
+## Moving and resizing the HUD
 
-Нажмите клавишу **K** (её можно переназначить в управлении игрой). Откроется редактор положения HUD:
+Press **K** (you can rebind this in Minecraft's Controls) to open the HUD editor:
 
-- перетаскивайте панель мышью;
-- вращайте колесо мыши, чтобы изменить размер;
-- нажмите **K** или кнопку подтверждения, чтобы сохранить;
-- нажмите **Esc**, чтобы отменить перемещение.
+- drag the panel with your mouse;
+- use the mouse wheel to resize it;
+- press **K** or **Done** to save;
+- press **Esc** to cancel.
 
-В настройках мода также можно выбрать готовое положение панели, её масштаб, отключить короткие сообщения о состоянии тела и переключить показ градусов Цельсия или Фаренгейта. Фаренгейт меняет только надписи на экране, но не расчёты и не урон.
+In the mod settings you can also choose a preset HUD position, adjust its scale, disable the short state messages in the middle of the screen, and switch between Celsius and Fahrenheit. Fahrenheit changes only the displayed degrees, not the simulation or damage.
 
-> **Совет.** Если вы часто носите броню, сделайте нагрудник с термометром первым улучшением после обычного термометра. HUD перестанет зависеть от того, что находится в руке.
+> **Tip.** If you wear armor regularly, craft a chestplate with a thermometer after your first plain thermometer. Your HUD will no longer depend on what you are holding.

@@ -1,69 +1,71 @@
-# Климат, сезоны и календарь
+# Climate, Seasons and the Calendar
 
-[← Главная](Home) · [Температура и HUD →](Temperature-and-HUD)
+[← Home](Home) · [Body temperature and the HUD →](Temperature-and-HUD)
 
-## Год идёт по своим правилам
+## A year with its own rhythm
 
-В Beyond Climate год состоит из **четырёх сезонов по три месяца**. Календарь — часть мира, а не временный эффект рядом с игроком.
+In Beyond Climate, a year has **four seasons of three months each**. The calendar belongs to the world; it is not a temporary effect tied to one player.
 
-| Сезон | Месяцы |
+| Season | Months |
 |---|---|
-| Весна | март, апрель, май |
-| Лето | июнь, июль, август |
-| Осень | сентябрь, октябрь, ноябрь |
-| Зима | декабрь, январь, февраль |
+| Spring | March, April, May |
+| Summer | June, July, August |
+| Autumn | September, October, November |
+| Winter | December, January, February |
 
-По умолчанию каждый месяц длится **10 игровых дней**. Длину месяца можно настроить от **3 до 30 дней**; сезон всегда включает три месяца. Январь, июль и остальные названия — настоящие месяцы общего мирового календаря.
+By default each month lasts **10 in-game days**. Month length can be set from **3 to 30 days**; a season always contains three months. January, July and the other names are real months of the shared world calendar.
 
-- **Дата двигается вместе с мировым временем.** Сон и обычное течение дня приближают следующий день.
-- **Календарь общий для мира.** На сервере у всех игроков одна дата.
-- **Он сохраняется вместе с миром.** Снять и заново повесить картину-календарь не значит сбросить время.
-- **Новый мир по умолчанию начинается ранней весной.** Стартовый сезон выбирается при создании мира.
+- **Date follows world time.** Sleeping and ordinary passage of days move the calendar forward.
+- **The calendar is shared.** On a server every player sees the same date.
+- **It is saved with the world.** Taking a calendar painting off the wall does not reset time.
+- **A new world begins in early spring by default.** The starting season can be chosen when creating the world.
 
-Команды администратора для календаря собраны в разделе [«Настройки и команды»](Settings-commands-FAQ).
+Administrator commands for the calendar are listed in [Settings and commands](Settings-commands-FAQ).
 
-## У каждого биома свой климат
+## Every biome has its own climate
 
-Климат биома задаёт его обычный температурный характер. Сверху накладываются сезон и время суток: одно и то же место ощущается по-разному весной и зимой, днём и ночью. Воздух в горах и на высоте холоднее, вода отводит тепло, а пещера обычно теплее поверхности.
+A biome's climate defines its normal temperature character. Season and time of day are layered on top: the same place feels different in spring and winter, at noon and at midnight. Higher altitude is colder, water draws heat away, and a cave is usually warmer than the surface.
 
-В игре это видно не только по цифрам HUD:
+You can see the climate in more than the HUD numbers:
 
-- меняются цвета травы и листвы, неба и тумана;
-- дожди сменяются снегом, если температура опускается до нуля и ниже;
-- снег и лёд тают, когда теплеет;
-- одни культуры чувствуют себя лучше в один сезон и перестают расти в другой;
-- к обычной погоде добавляются сезонные аномалии — например, метель или зной. На лёгкой сложности они слабее и реже, на высокой — опаснее.
+- grass and foliage colours, the sky and fog change with the season;
+- rain turns to snow when the temperature is at or below freezing;
+- snow and ice build up in freezing weather and melt as it warms;
+- crops have different seasonal comfort zones and stop growing outside their temperature range;
+- seasonal anomalies join ordinary weather, for example a blizzard or a heatwave. On Easy they are weaker and less frequent; on Hard they are more dangerous.
 
-### Дождь, снег и лёд
+### Rain, snow and ice
 
-Погода опирается на температуру. При морозе осадки выпадают снегом, при тепле — дождём. Снежный покров и лёд меняются под действием температуры, поэтому зимой реки и озёра могут замёрзнуть, а весной — снова оттаять.
+Weather depends on temperature. In freezing conditions precipitation falls as snow; in warmth it falls as rain. Snow cover and ice respond to temperature, so winter transforms the landscape and warming weather changes it again.
 
-Дождь и вода **мочат**. Мокрый игрок быстрее теряет тепло на холоде. Надёжная крыша защищает от дождя: стоя под ней, вы не намокнете. Но один навес без стен не считается тёплым домом.
+Rain and water make you **wet**. A wet player loses heat much faster in cold conditions. A proper roof keeps the rain off: you do not get wet while sheltered beneath it. But a roof with no walls is not a warm home.
 
-## Растения и времена года
+## Crops and the seasons
 
-У каждой культуры есть свой комфортный диапазон температур. Если в поле слишком холодно или чересчур жарко, растение может не расти, даже если грядка ухожена. В подходящем сезоне и климате урожай развивается как обычно.
+Every crop has its own comfortable temperature range. If a field is too cold or too hot, the plant may stop growing even when the soil is tilled and well kept. In a suitable season and climate, crops develop normally.
 
-Это делает сезонное земледелие частью выживания:
+Check the seed's tooltip: the mod tells you at which temperatures it grows. The right season and good ground are only part of the job.
 
-- в тёплый сезон растения растут под открытым небом;
-- в холода помогает **закрытая теплица** — помещение с источником тепла, например печью;
-- смотрите на температуру воздуха и состояние грядок, а не только на часы игрового дня.
+Seasonal farming is part of survival:
 
-## Шейдеры и сезонная картинка
+- in warm weather crops grow outdoors;
+- in cold weather a **closed greenhouse** with a heat source such as a furnace extends the growing window;
+- watch air temperature and the seed tooltip rather than only the time of day. In extreme heat, cooling the greenhouse matters as well.
 
-Beyond Climate поддерживает сезонную совместимость с **Euphoria Patches / Complementary**. Чтобы шейдер показывал тот же сезон, что и мод:
+## Shaders and the seasonal look
 
-1. Включите сезонную совместимость в настройках Beyond Climate.
-2. В Euphoria/Complementary установите длину сезона **равной числу дней в месяце × 3**. Для стандартных 10 дней это **30 дней**.
-3. После изменения длины месяца перезагрузите шейдер.
+Beyond Climate has seasonal compatibility with **Euphoria Patches / Complementary**. To make the shader display the same season as the mod:
 
-Мод также умеет определять рабочий угол солнца у BSL, Complementary/Euphoria и Photon. Поправка на солнце и тень особенно заметна в холоде и жаре: солнечный свет слегка согревает на морозе, а тень облегчает перегрев. В игре это ориентировочно **+7 °C** на солнце в холоде и **−7 °C** в тени в жару. На сервере с разными шейдерпаками у игроков эту поправку обычно отключают.
+1. Enable seasonal compatibility in Beyond Climate's settings.
+2. In Euphoria/Complementary set the season length to **the number of days in a month × 3**. With the default 10-day months that is **30 days**.
+3. Reload the shader after changing the month length.
 
-Цвета мира и сезонные изменения погоды работают независимо от шейдеров. Если шейдеры не установлены или выключены, мод всё равно считает температуру.
+The mod also detects the working sun angle for BSL, Complementary/Euphoria and Photon. Sunlight and shade matter most in extremes: the sun gives a little warmth in cold weather, and shade eases overheating in the heat. The in-game guide gives the values as roughly **+7 °C** in sunlight while cold and **−7 °C** in shade while hot. On a multiplayer server, players usually have different shader packs, so this correction is normally disabled there.
 
-## Календарь на стене
+Seasonal colours and weather changes work without shaders. If no shader pack is installed, or shaders are switched off, temperature still works normally.
 
-Скрафтите **картину-календарь** и повесьте её как обычную картину. Возьмите календарь в руку, наведитесь на стену и нажмите правой кнопкой. Зажатый Shift при клике позволяет повесить его даже на печь или сундук.
+## A calendar on the wall
 
-Календарь показывает текущий месяц, число и год и меняется вместе с миром. Это удобный способ заранее понять, сколько дней осталось до зимы или до следующей весны.
+Craft the **Calendar** painting and hang it like a normal painting. Take the calendar in your hand, look at a wall and right-click. Holding Shift lets you place it even on a furnace or a chest.
+
+The calendar shows the current month, day and year and updates with the world. It helps you see how many days remain until winter or the next spring.

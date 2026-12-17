@@ -1,44 +1,44 @@
-# Beyond Climate — гайд для игроков
+# Beyond Climate — Player Guide
 
-> **Beyond Climate 0.1.0 Beta** · Minecraft **26.3** · Fabric · Java 25 · клиент и сервер.
+> **Beyond Climate 0.1.0 Beta** · Minecraft **26.3** · Fabric · Java 25 · client and server
 
-**Beyond Climate** — один мод о климате и выживании. Он добавляет четыре сезона, мировой календарь и температуру тела, которая зависит от погоды, высоты, воды, одежды, еды и тепла вокруг. Дом защищает от непогоды, костёр и печь греют, лёд и снег охлаждают, а перегрев и переохлаждение могут убить.
+**Beyond Climate** is a climate and survival mod. It brings together four seasons, a world climate calendar and a body-temperature system in one mod. Weather, altitude, moisture, shelter, clothing and food all affect how your character handles cold and heat.
 
-Это подробный гайд для игры. Он описывает публичную Beta 0.1.0; черновики и будущие планы из дорожной карты здесь не выдаются за готовые механики.
+This is the detailed player guide for the public Beta 0.1.0 release. It explains what is actually in the mod; ideas from the roadmap are not presented here as finished features.
 
-## С чего начать
+## Start here
 
-1. [Установите мод и подготовьтесь к первому дню](Installation-and-first-day).
-2. [Разберитесь с температурой тела, экраном HUD и термометром](Temperature-and-HUD).
-3. [Научитесь строить укрытия, греться и охлаждаться](Survival-practices).
-4. [Скрафтите термометр, календарь и утеплённую броню](Recipes).
-5. [Узнайте, как меняется год, растут растения и работают шейдеры](Climate-and-calendar).
-6. [Загляните в настройки, команды и ответы на частые вопросы](Settings-commands-FAQ).
+1. [Install Beyond Climate and prepare for your first day](Installation-and-first-day).
+2. [Understand body temperature, the HUD and the thermometer](Temperature-and-HUD).
+3. [Learn to stay warm, cool down and survive bad weather](Survival-practices).
+4. [Craft the thermometer, calendar, insulated armor and more](Recipes).
+5. [Find out how seasons, climate, crops and shaders work](Climate-and-calendar).
+6. [Check settings, commands and the troubleshooting FAQ](Settings-commands-FAQ).
 
-## Коротко о главном
+## At a glance
 
-| Что | Как это работает |
+| Feature | How it works |
 |---|---|
-| **Климат и сезоны** | У каждого биома свой климат. Сезон меняет температуру, погоду, урожай и облик мира. В году четыре сезона по три месяца. |
-| **Температура тела** | Норма — около **+36,6 °C**. Тело меняется с задержкой вслед за тем, что ощущает кожа. Холод ниже **+34,0 °C** и жар выше **+39,2 °C** наносят урон. |
-| **Воздух и вода** | На воздух влияют биом, сезон, время суток, высота и погода. В воде и на высоте холоднее; пещера обычно теплее поверхности. |
-| **Укрытие и одежда** | Закрытое помещение сохраняет тепло и прохладу. Сухая утеплённая броня замедляет и нагрев, и охлаждение; мокрая почти не греет. |
-| **Еда** | Тёплая пища согревает, холодная — охлаждает. Цветная чашка рядом с человечком показывает направление эффекта. |
-| **Термометр** | В руке или на нагруднике открывает числовые показатели HUD. Без него всегда виден только маленький человечек-индикатор. |
-| **Календарь** | Картина показывает месяц, день и год. Время идёт по мировым часам; дата общая для всех игроков мира. |
+| **Climate and seasons** | Every biome has its own climate. Seasons change temperature, weather, harvests and the look of the world. A year has four seasons of three months each. |
+| **Body temperature** | Normal is around **+36.6 °C**. Your body follows what your skin feels with a delay. Cold at **+34.0 °C or below** and heat at **+39.2 °C or above** cause damage. |
+| **Air and water** | Air temperature depends on biome, season, time of day, altitude and weather. Higher up and in water it is colder; a cave is usually warmer than the surface. |
+| **Shelter and clothing** | An enclosed home keeps warmth or coolness in. Dry insulated armor slows both warming and cooling; wet wool barely insulates. |
+| **Food** | Warm food warms you; cold food cools you down. A coloured cup next to the little figure shows which way it is pushing your body. |
+| **Thermometer** | Holding it or wearing it on a chestplate reveals the numeric HUD. Without one, only the small figure is always visible. |
+| **Calendar** | A wall painting shows the month, day and year. Time follows world time, and every player shares the same world date. |
 
-## Важно знать о версии
+## Version facts
 
-- Сейчас мод поддерживает **только Minecraft 26.3**. Версия 26.4 ещё не поддерживается.
-- Нужны **Java 25**, **Fabric Loader 0.19.5 или новее** и **Fabric API 0.166.2 или новее**.
-- Файл выпуска — `beyond_climate-0.1.0.jar`. Не используйте рабочие dev-сборки вместо публичного релиза.
-- Мод работает и на клиенте, и на сервере.
-- Beyond Climate распространяется по лицензии **MIT**.
+- This release supports **Minecraft 26.3 only**. Minecraft 26.4 is not supported yet.
+- You need **Java 25**, **Fabric Loader 0.19.5 or newer** and **Fabric API 0.166.2 or newer**.
+- The release file is `beyond_climate-0.1.0.jar`. Use the public release, not a development build.
+- The mod runs on **both client and server**.
+- Beyond Climate is distributed under the **MIT License**.
 
-## Полезные ссылки
+## Useful links
 
-- [Официальный сайт Beyond Climate](https://beyondmods.github.io/beyond/) — оформление, механики, скриншоты и дорожная карта.
-- [Репозиторий проекта на GitHub](https://github.com/beyondmods/beyond).
-- Страница выпуска и обратная связь — на CurseForge.
+- [Beyond Climate official website](https://beyondmods.github.io/beyond/) — mechanics, screenshots, recipes and roadmap.
+- [Beyond Climate on GitHub](https://github.com/beyondmods/beyond).
+- Look for the release download and feedback links on the CurseForge project page.
 
-> **Совет новичку.** В первый день до наступления ночи урон от температуры не наносится. Потратьте это время на разведку, инструменты и простой закрытый дом, а термометр возьмите в руку — так вы сразу увидите, что происходит с телом.
+> **New player tip.** You take no temperature damage until the first night. Spend that time on exploration, tools and a simple closed shelter, and hold the thermometer in your hand so you can see exactly what the climate is doing to you.

@@ -1,18 +1,18 @@
 **Beyond Climate**
 
-[Главная](Home)
+[Home](Home)
 
-**Гайд игрока**
+**Player Guide**
 
-- [Установка и первый день](Installation-and-first-day)
-- [Температура и HUD](Temperature-and-HUD)
-- [Климат и календарь](Climate-and-calendar)
-- [Как согреться и охладиться](Survival-practices)
-- [Рецепты](Recipes)
-- [Настройки, команды и FAQ](Settings-commands-FAQ)
+- [Installation and Your First Day](Installation-and-first-day)
+- [Body Temperature and the HUD](Temperature-and-HUD)
+- [Climate, Seasons and the Calendar](Climate-and-calendar)
+- [Staying Warm and Cooling Down](Survival-practices)
+- [Recipes](Recipes)
+- [Settings, Commands and FAQ](Settings-commands-FAQ)
 
 ---
 
-[Официальный сайт](https://beyondmods.github.io/beyond/)
+[Official website](https://beyondmods.github.io/beyond/)
 
 [GitHub](https://github.com/beyondmods/beyond)

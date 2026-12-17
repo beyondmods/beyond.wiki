@@ -1,54 +1,54 @@
-# Установка и первый день
+# Installation and Your First Day
 
-[← Главная](Home) · [Температура и HUD →](Temperature-and-HUD)
+[← Home](Home) · [Temperature and HUD →](Temperature-and-HUD)
 
-## Что понадобится
+## Requirements
 
-| Компонент | Требование |
+| Component | Requirement |
 |---|---|
-| Minecraft | **только 26.3** |
-| Загрузчик модов | **Fabric Loader 0.19.5+** |
-| Библиотека | **Fabric API 0.166.2+** |
+| Minecraft | **26.3 only** |
+| Mod loader | **Fabric Loader 0.19.5+** |
+| Library | **Fabric API 0.166.2+** |
 | Java | **Java 25** |
-| Сторона | клиент и сервер |
+| Environment | Client and server |
 
-Мод собран под Fabric. Версия 26.4 в этом выпуске не поддерживается: не устанавливайте файл в неё в расчёте на совместимость.
+Beyond Climate is a Fabric mod. This release does not support Minecraft 26.4; do not install the jar there and expect it to work.
 
-## Установка
+## Installation
 
-1. Установите **Fabric Loader** для Minecraft **26.3** и запускайте игру с **Java 25**.
-2. Скачайте со страницы проекта на CurseForge публичный файл **`beyond_climate-0.1.0.jar`**. Это Beta-выпуск; не заменяйте его dev-сборкой.
-3. Положите в папку `mods` профиля Fabric два файла: **Fabric API** и **`beyond_climate-0.1.0.jar`**.
-4. Если играете на своём сервере, установите мод и на сервер, и на клиент. Выделенному серверу нужны Fabric Loader, Fabric API и Java 25.
-5. Запустите игру. Если другие моды меняют климат или температуру тела, проверяйте сочетание в отдельном тестовом мире.
+1. Install **Fabric Loader** for Minecraft **26.3** and run the game with **Java 25**.
+2. Download the public **`beyond_climate-0.1.0.jar`** from the CurseForge project page. It is a Beta release; do not replace it with a dev build.
+3. Put two files into the `mods` folder of your Fabric profile: **Fabric API** and **`beyond_climate-0.1.0.jar`**.
+4. To play on a server, install the mod on both the server and the client. A dedicated server needs Fabric Loader, Fabric API and Java 25.
+5. Launch the game. If other mods change climate or body temperature, test the combination in a separate world first.
 
-### Что рекомендуют авторы
+### What the authors recommend
 
-По описанию выпуска, играть интереснее с **Mod Menu**, **Terralith**, **Tectonic**, **Farmer's Delight** и шейдерами **Complementary Unbound + Euphoria Patcher + Distant Horizons** — если компьютер справляется. Это рекомендации, а не обязательные зависимости Beyond Climate.
+The release description recommends playing with **Mod Menu**, **Terralith**, **Tectonic**, **Farmer's Delight** and the **Complementary Unbound + Euphoria Patcher + Distant Horizons** shader setup, provided your computer can handle it. These are recommendations, not required dependencies of Beyond Climate.
 
-## Первый запуск
+## First launch
 
-В начале игры вы получаете **термометр** и **книгу-подсказку**. Возьмите термометр в руку: в правом нижнем углу появится цветной человечек, а рядом — числовые показатели воздуха, воды, тела и промокания.
+You start with a **thermometer** in your inventory and a **guide book** with the basic recipes. Hold the thermometer in your hand: a coloured figure appears near the bottom of the screen, along with numeric readings for air, water, body temperature and wetness.
 
-Новый мир по умолчанию начинается **ранней весной**. Стартовый сезон можно выбрать при создании мира; календарь уже идущего мира так не изменить — для него есть команда администратора.
+A new world starts in **early spring** by default. You can choose the starting season when creating a world; an existing world's starting season setting will not move its calendar afterwards. Administrators can change an existing calendar with a command.
 
-### Первый день — безопасный старт
+### Day one is a safe start
 
-До наступления ночи первого дня действует защита: температура тела **не наносит урон**, а метель не начинается. Это не делает погоду безобидной для всего остального: после ночи холод и жара быстро станут опасными, если встретить их без подготовки.
+Until the first night, temperature damage is disabled and a blizzard will not begin. This gives you time to prepare, but it does not make the world harmless: after that first night, cold or heat can become dangerous very quickly without shelter.
 
-Что успеть сделать:
+What to do first:
 
-1. **Осмотритесь.** Найдите лес, шерсть, железо, воду и подходящее место для дома. В снежном или пустынном биоме не оставайтесь без укрытия.
-2. **Сделайте инструменты.** Доски, палка, каменный инструмент и печь — база для первого жилища.
-3. **Поставьте простой закрытый дом.** Четыре стены, крыша, дверь и свет. Открытая дверь или дыра в крыше разрушают защиту от непогоды.
-4. **Разведите огонь внутри.** Костёр или печь рядом с местом отдыха помогут пережить прохладную ночь. Не жгите дом: огонь ставьте как обычный блок с соблюдением правил игры.
-5. **Следите за HUD.** Человечек голубеет от холода и краснеет от жара. Цвет означает стадию, а не точный градус; цифры показывает термометр.
-6. **Копите шерсть и еду.** Утеплённая броня, тёплый суп и запас топлива дадут гораздо больше свободы на следующий день.
+1. **Look around.** Find trees, wool, iron, water and a good place for a home. If you spawn in a snowy biome or a desert, find shelter fast.
+2. **Craft basic tools.** Planks, sticks, a stone tool and a furnace are the foundation of your first base.
+3. **Build a simple closed home.** Four walls, a roof, a door and some light. An open door or a hole in the roof breaks its protection from the weather.
+4. **Light a fire indoors.** A campfire or furnace near where you rest will help you through a cold night. Place fire with normal care and keep it away from flammable surroundings.
+5. **Watch the HUD.** The figure turns blue in cold and red in heat. Colour shows the stage, not an exact temperature; the thermometer shows the numbers.
+6. **Collect wool and food.** Insulated armor, a warm meal and a fuel reserve make the next day much easier.
 
-> **Если рядом нет шерсти.** Сначала надёжно закройтесь от дождя и холода. Одежду можно сделать позже; в первый день важнее не оставаться мокрым на морозе.
+> **No wool nearby?** Get dry and sheltered first. Clothing can wait; staying warm and out of cold water matters more on day one.
 
-## Куда идти дальше
+## Continue reading
 
-- Разберитесь, [что означают цифры и значки HUD](Temperature-and-HUD).
-- Сделайте [термометр на нагрудник и утеплённый комплект](Recipes).
-- Узнайте, [как пережить мороз, жару и метель](Survival-practices).
+- Learn [what the numbers and icons on the HUD mean](Temperature-and-HUD).
+- Craft a [chestplate with a thermometer and a wool-insulated set](Recipes).
+- Read [how to survive cold, heat, wetness and blizzards](Survival-practices).
